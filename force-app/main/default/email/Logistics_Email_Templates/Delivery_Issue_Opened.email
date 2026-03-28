@@ -1,0 +1,15 @@
+code force-app/main/default/email/Logistics_Email_Templates/Delivery_Issue_Opened.email
+```
+```
+Dear Team,
+
+A new delivery issue has been reported and requires your attention.
+
+Issue Number : {!Delivery_Issue__c.Name}
+Issue Type   : {!Delivery_Issue__c.Issue_Type__c}
+Status       : {!Delivery_Issue__c.Status__c}
+
+Please investigate and update the issue status as soon as possible.
+
+Regards,
+Logistics Management System

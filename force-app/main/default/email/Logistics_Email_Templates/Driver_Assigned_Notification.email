@@ -1,0 +1,16 @@
+code force-app/main/default/email/Logistics_Email_Templates/Driver_Assigned_Notification.email
+```
+```
+Dear {!Delivery_Request__c.Owner},
+
+Your delivery request {!Delivery_Request__c.Name} for customer {!Delivery_Request__c.Customer_Name__c} has been assigned to a driver.
+
+Current Status : {!Delivery_Request__c.Status__c}
+Priority       : {!Delivery_Request__c.Priority__c}
+Pickup Address : {!Delivery_Request__c.Pickup_Address__c}
+Delivery Address: {!Delivery_Request__c.Delivery_Address__c}
+
+The driver will begin the pickup process shortly.
+
+Regards,
+Logistics Management System

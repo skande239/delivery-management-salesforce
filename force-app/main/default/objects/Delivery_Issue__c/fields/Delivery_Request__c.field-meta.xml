@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_Request__c</fullName>
+    <externalId>false</externalId>
+    <label>Delivery Request</label>
+    <referenceTo>Delivery_Request__c</referenceTo>
+    <relationshipLabel>Delivery Issues</relationshipLabel>
+    <relationshipName>Delivery_Issues</relationshipName>
+    <required>false</required>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <type>Lookup</type>
+</CustomField>

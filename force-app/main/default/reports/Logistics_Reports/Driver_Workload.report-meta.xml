@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>NAME</field>
+    </columns>
+    <columns>
+        <field>Availability__c</field>
+    </columns>
+    <columns>
+        <field>Current_City__c</field>
+    </columns>
+    <columns>
+        <field>Phone__c</field>
+    </columns>
+    <description>Shows each driver with their current availability.</description>
+    <format>Tabular</format>
+    <name>Driver Workload</name>
+    <reportType>Driver__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+</Report>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultLandingTab>Delivery_Request__c</defaultLandingTab>
+    <description>Logistics Management App for tracking deliveries, drivers, and issues.</description>
+    <formFactors>Large</formFactors>
+    <formFactors>Small</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <label>Logistics Management</label>
+    <navType>Standard</navType>
+    <tabs>Delivery_Request__c</tabs>
+    <tabs>Driver__c</tabs>
+    <tabs>Delivery_Issue__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar/>
+</CustomApplication>

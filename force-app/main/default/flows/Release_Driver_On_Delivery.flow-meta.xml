@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <description>When a Delivery Request status changes to Delivered, releases the driver back to Available via DriverReleaseService.</description>
+    <label>Release Driver On Delivery</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value><stringValue>LightningFlowBuilder</stringValue></value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>176</locationX>
+        <locationY>0</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Status__c</field>
+            <operator>EqualTo</operator>
+            <value><stringValue>Delivered</stringValue></value>
+        </filters>
+        <object>Delivery_Request__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+        <connector>
+            <targetReference>Release_Driver_Action</targetReference>
+        </connector>
+    </start>
+    <actionCalls>
+        <name>Release_Driver_Action</name>
+        <label>Release Driver Action</label>
+        <locationX>176</locationX>
+        <locationY>120</locationY>
+        <actionName>DriverReleaseService</actionName>
+        <actionType>apex</actionType>
+        <inputParameters>
+            <name>requestIds</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+    </actionCalls>
+    <status>Active</status>
+</Flow>
